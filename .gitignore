@@ -1,0 +1,17 @@
+# Run outputs
+results/
+*.sam
+*.bam
+*.bai
+run_log.txt
+
+# Conda env
+tcr_env/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
